@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller
+#  Note: If you want to share the EXE via GitHub, remove 'dist/' and 'charging_notifier.exe'
+#  But usually, it's better to let users build it themselves or use GitHub Releases.
+build/
+dist/
+*.spec
+charging_notifier.exe
+
+# Environments
+.venv/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
